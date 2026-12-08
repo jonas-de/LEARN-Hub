@@ -300,7 +300,7 @@ export const AccountDashboardPage: React.FC = () => {
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="space-y-2">
+              <div className="flex flex-col gap-2">
                 <Label className="text-sm font-medium text-muted-foreground">
                   {t("account.email")}
                 </Label>
@@ -309,7 +309,7 @@ export const AccountDashboardPage: React.FC = () => {
                   <span className="text-sm">{user?.email}</span>
                 </div>
               </div>
-              <div className="space-y-2">
+              <div className="flex flex-col gap-2">
                 <Label className="text-sm font-medium text-muted-foreground">
                   {t("account.role")}
                 </Label>
@@ -336,7 +336,7 @@ export const AccountDashboardPage: React.FC = () => {
           <CardContent>
             <form onSubmit={handleSaveProfile} className="space-y-4">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="space-y-2">
+                <div className="flex flex-col gap-2">
                   <Label htmlFor="firstName">{t("account.firstName")}</Label>
                   <Input
                     id="firstName"
@@ -347,7 +347,7 @@ export const AccountDashboardPage: React.FC = () => {
                     placeholder={t("account.enterFirstName")}
                   />
                 </div>
-                <div className="space-y-2">
+                <div className="flex flex-col gap-2">
                   <Label htmlFor="lastName">{t("account.lastName")}</Label>
                   <Input
                     id="lastName"
@@ -359,7 +359,7 @@ export const AccountDashboardPage: React.FC = () => {
                   />
                 </div>
               </div>
-              <div className="space-y-2">
+              <div className="flex flex-col gap-2">
                 <Label htmlFor="email">{t("account.emailAddress")}</Label>
                 <Input
                   id="email"
@@ -369,7 +369,7 @@ export const AccountDashboardPage: React.FC = () => {
                   placeholder={t("account.enterEmail")}
                 />
               </div>
-              <div className="space-y-2">
+              <div className="flex flex-col gap-2">
                 <Label htmlFor="password">{t("account.newPassword")}</Label>
                 <Input
                   id="password"
@@ -436,7 +436,7 @@ export const AccountDashboardPage: React.FC = () => {
                         <li>• {t("account.deleteItem4")}</li>
                       </ul>
                     </div>
-                    <div className="space-y-2">
+                    <div className="flex flex-col gap-2">
                       <Label htmlFor="delete_confirm">
                         {t("account.typeDelete")}
                       </Label>

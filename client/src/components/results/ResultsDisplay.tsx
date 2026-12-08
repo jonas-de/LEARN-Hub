@@ -553,7 +553,7 @@ export const ResultsDisplay: React.FC<ResultsDisplayProps> = ({
 
                       {/* Expanded activity sub-rows */}
                       {isExpanded && (
-                        <div className="bg-muted/10 border-t border-border/50">
+                        <div className="bg-muted/10">
                           {activities.map((activity, idx) => (
                             <ActivitySubRow
                               key={`${index}-${activity.id || idx}`}

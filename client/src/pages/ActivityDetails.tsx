@@ -837,7 +837,7 @@ export const ActivityDetails: React.FC = () => {
 
           {/* Learning Level */}
           {activity.bloomLevel && bloomIndex >= 0 && (
-            <section className="space-y-4">
+            <section className="flex flex-col gap-4">
               <div className="flex items-center gap-2">
                 <h2 className="text-base font-semibold text-foreground">
                   {t("activityDetails.bloomLevel")}
@@ -867,7 +867,7 @@ export const ActivityDetails: React.FC = () => {
               </div>
 
               {/* Mobile: badge */}
-              <span className="sm:hidden inline-flex items-center gap-1.5 rounded-full border border-primary/20 bg-primary/10 px-3 py-1.5 text-sm font-medium text-primary">
+              <span className="sm:hidden inline-flex self-start items-center gap-1.5 rounded-full border border-primary/20 bg-primary/10 px-3 py-1.5 text-sm font-medium text-primary">
                 <Check className="h-3.5 w-3.5 shrink-0" />
                 {t("activityDetails.bloomStage", {
                   current: bloomIndex + 1,

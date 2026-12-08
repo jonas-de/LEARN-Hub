@@ -367,7 +367,7 @@ export const RecommendationForm: React.FC<RecommendationFormProps> = ({
         return (
           <div className="space-y-4">
             <div className="flex items-center justify-between rounded-lg border bg-card p-4">
-              <div className="space-y-0.5">
+              <div className="flex flex-col gap-0.5">
                 <Label className="text-base font-medium">
                   {t("recommendationForm.allowLessonPlans")}
                 </Label>
@@ -398,7 +398,7 @@ export const RecommendationForm: React.FC<RecommendationFormProps> = ({
                   }}
                 />
                 <div className="flex items-center justify-between rounded-lg border bg-card p-4">
-                  <div className="space-y-0.5">
+                  <div className="flex flex-col gap-0.5">
                     <Label className="text-base font-medium">
                       {t("recommendationForm.includeBreaks")}
                     </Label>

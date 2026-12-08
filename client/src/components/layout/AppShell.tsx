@@ -95,7 +95,7 @@ const UserAvatarDropdown: React.FC<UserAvatarDropdownProps> = ({
       </DropdownMenuTrigger>
       <DropdownMenuContent side="bottom" align="end" className="w-56">
         <DropdownMenuLabel className="font-normal">
-          <div className="flex flex-col space-y-1">
+          <div className="flex flex-col gap-1">
             <p className="text-sm font-medium leading-none">{displayName}</p>
             {user?.email && (
               <p className="text-xs leading-none text-muted-foreground">

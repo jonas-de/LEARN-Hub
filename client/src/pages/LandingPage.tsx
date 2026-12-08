@@ -409,7 +409,7 @@ const LibraryWithFiltersMockup: React.FC = () => (
                 Aktivitätsmerkmale
               </p>
               <div className="grid grid-cols-4 gap-4">
-                <div className="space-y-1.5">
+                <div className="flex flex-col gap-1.5">
                   <span className="text-xs font-medium text-muted-foreground">
                     Format
                   </span>
@@ -429,7 +429,7 @@ const LibraryWithFiltersMockup: React.FC = () => (
                     ))}
                   </div>
                 </div>
-                <div className="space-y-1.5">
+                <div className="flex flex-col gap-1.5">
                   <span className="text-xs font-medium text-muted-foreground">
                     Bloom-Stufe
                   </span>
@@ -451,7 +451,7 @@ const LibraryWithFiltersMockup: React.FC = () => (
                     )}
                   </div>
                 </div>
-                <div className="space-y-1.5">
+                <div className="flex flex-col gap-1.5">
                   <span className="text-xs font-medium text-muted-foreground">
                     Ressourcen
                   </span>
@@ -466,7 +466,7 @@ const LibraryWithFiltersMockup: React.FC = () => (
                     ))}
                   </div>
                 </div>
-                <div className="space-y-1.5">
+                <div className="flex flex-col gap-1.5">
                   <span className="text-xs font-medium text-muted-foreground">
                     Themen
                   </span>

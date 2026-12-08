@@ -56,7 +56,7 @@ export const BreakCard: React.FC<BreakCardProps> = ({ breakData }) => {
 
             {/* Break Reasons */}
             {breakData.reasons && breakData.reasons.length > 0 && (
-              <div className="space-y-2">
+              <div className="flex flex-col gap-2">
                 <span className="text-sm font-medium text-muted-foreground">
                   {t("breakCard.whyThisBreak")}
                 </span>

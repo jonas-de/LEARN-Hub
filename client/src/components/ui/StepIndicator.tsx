@@ -69,7 +69,7 @@ export const StepIndicator: React.FC<StepIndicatorProps> = ({
                     idx < currentStepIndex &&
                       "bg-primary text-primary-foreground shadow-md shadow-primary/20",
                     idx === currentStepIndex &&
-                      "bg-primary text-primary-foreground ring-[3px] ring-primary/20 shadow-md shadow-primary/20",
+                      "bg-primary text-primary-foreground ring-3 ring-primary/20 shadow-md shadow-primary/20",
                     idx > currentStepIndex &&
                       "bg-muted text-muted-foreground border border-border",
                   )}

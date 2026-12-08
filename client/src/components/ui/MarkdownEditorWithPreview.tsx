@@ -175,7 +175,7 @@ const ImageRegenerationBar: React.FC<{
   };
 
   return (
-    <div className="flex flex-col gap-1.5 mb-3">
+    <div className="flex flex-col gap-1.5">
       <div className="flex flex-wrap items-center gap-2 rounded-md border bg-muted/30 px-3 py-2">
         <Select
           value={String(selectedPosition)}
