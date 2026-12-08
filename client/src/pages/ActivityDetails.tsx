@@ -491,13 +491,13 @@ export const ActivityDetails: React.FC = () => {
 
       {/* Hero header */}
       {activity.thumbnailUrl ? (
-        <div className="relative flex flex-col rounded-xl border border-primary/10 overflow-hidden min-h-[12rem] sm:min-h-[16rem]">
+        <div className="relative flex flex-col rounded-xl border border-primary/10 overflow-hidden min-h-48 sm:min-h-64">
           <img
             src={`${activity.thumbnailUrl}?width=1200`}
             alt=""
             className="absolute inset-0 w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+          <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/20 to-transparent" />
 
           {/* Actions pinned to top-right */}
           <div className="relative flex justify-end p-3">
@@ -569,7 +569,7 @@ export const ActivityDetails: React.FC = () => {
 
           {/* Title + chips at bottom */}
           <div className="relative mt-auto px-5 pb-5 pt-8 space-y-3">
-            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-white drop-shadow">
+            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-white drop-shadow-sm">
               {activity.name}
             </h1>
             <div className="flex flex-wrap gap-2 text-xs">

@@ -102,7 +102,7 @@ export const MainLayout: React.FC<MainLayoutProps> = ({
         className={cn(
           "app-sidebar hidden shrink-0 border-r border-border/70 lg:flex lg:flex-col",
           "transition-[width] duration-200 ease-in-out overflow-hidden",
-          isCollapsed ? "w-[3.5rem]" : "w-56",
+          isCollapsed ? "w-14" : "w-56",
         )}
       >
         <div className="flex-1 overflow-y-auto">
@@ -144,7 +144,7 @@ export const MainLayout: React.FC<MainLayoutProps> = ({
       {/* ── Mobile Overlay ── */}
       {isMobileOpen && (
         <div
-          className="fixed inset-0 bg-black/40 backdrop-blur-sm z-40 lg:hidden"
+          className="fixed inset-0 bg-black/40 backdrop-blur-xs z-40 lg:hidden"
           onClick={closeMobile}
         />
       )}
@@ -158,7 +158,7 @@ export const MainLayout: React.FC<MainLayoutProps> = ({
         )}
       >
         {/* Drawer header - matches AppShell header style */}
-        <div className="app-header flex h-[3.75rem] shrink-0 items-center justify-between px-4 text-primary-foreground">
+        <div className="app-header flex h-15 shrink-0 items-center justify-between px-4 text-primary-foreground">
           <Link
             to="/"
             className="flex items-center gap-2 hover:opacity-90 transition-opacity"

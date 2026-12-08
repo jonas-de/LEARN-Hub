@@ -218,7 +218,7 @@ export const AccountDashboardPage: React.FC = () => {
           </Card>
 
           {/* Registration Call-to-Action */}
-          <Card className="border-primary/20 bg-gradient-to-r from-primary/5 to-primary/10">
+          <Card className="border-primary/20 bg-linear-to-r from-primary/5 to-primary/10">
             <CardHeader>
               <div className="flex items-center gap-3">
                 <div className="p-2 bg-primary rounded-lg">
