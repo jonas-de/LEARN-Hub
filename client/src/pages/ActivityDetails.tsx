@@ -649,7 +649,7 @@ export const ActivityDetails: React.FC = () => {
       ) : (
         <div className="rounded-xl border border-primary/10 overflow-hidden bg-primary/5 px-5 py-5 space-y-4">
           {/* No-thumbnail: title + actions + chips */}
-          <div className="space-y-3">
+          <div>
             <div className="flex items-start justify-between gap-3">
               <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
                 {activity.name}

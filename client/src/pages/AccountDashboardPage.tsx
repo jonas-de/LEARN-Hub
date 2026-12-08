@@ -407,7 +407,7 @@ export const AccountDashboardPage: React.FC = () => {
             </div>
           </CardHeader>
           <CardContent>
-            <div className="space-y-4">
+            <div>
               <div className="p-4 bg-destructive/5 border border-destructive/20 rounded-lg">
                 <h4 className="font-medium text-destructive mb-2">
                   {t("account.deleteAccount")}

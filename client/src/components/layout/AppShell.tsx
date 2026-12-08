@@ -166,7 +166,7 @@ const SharedHeader: React.FC = () => {
             alt="LEARN-Hub"
             className="h-7 w-7 rounded-lg border border-white/20 bg-white/10 p-0.5"
           />
-          <span className="font-bold text-sm sm:text-base tracking-tight leading-none">
+          <span className="font-bold text-sm sm:text-base tracking-tight leading-none sm:leading-6">
             LEARN-Hub
           </span>
           <span className="text-[10px] font-medium opacity-60 leading-none hidden sm:block">

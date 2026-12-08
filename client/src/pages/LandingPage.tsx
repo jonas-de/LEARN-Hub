@@ -378,9 +378,9 @@ const LibraryWithFiltersMockup: React.FC = () => (
                   </span>
                 </div>
                 <div className="relative h-2 bg-muted rounded-full">
-                  <div className="absolute left-[25%] right-[30%] top-0 bottom-0 bg-primary rounded-full" />
-                  <div className="absolute left-[25%] top-1/2 -translate-y-1/2 w-4 h-4 rounded-full border-2 border-primary bg-background shadow-sm" />
-                  <div className="absolute right-[30%] top-1/2 -translate-y-1/2 w-4 h-4 rounded-full border-2 border-primary bg-background shadow-sm" />
+                  <div className="absolute left-1/4 right-3/10 top-0 bottom-0 bg-primary rounded-full" />
+                  <div className="absolute left-1/4 top-1/2 -translate-y-1/2 w-4 h-4 rounded-full border-2 border-primary bg-background shadow-sm" />
+                  <div className="absolute right-3/10 top-1/2 -translate-y-1/2 w-4 h-4 rounded-full border-2 border-primary bg-background shadow-sm" />
                 </div>
               </div>
               <div className="space-y-3">
@@ -394,9 +394,9 @@ const LibraryWithFiltersMockup: React.FC = () => (
                   </span>
                 </div>
                 <div className="relative h-2 bg-muted rounded-full">
-                  <div className="absolute left-[10%] right-[40%] top-0 bottom-0 bg-primary rounded-full" />
-                  <div className="absolute left-[10%] top-1/2 -translate-y-1/2 w-4 h-4 rounded-full border-2 border-primary bg-background shadow-sm" />
-                  <div className="absolute right-[40%] top-1/2 -translate-y-1/2 w-4 h-4 rounded-full border-2 border-primary bg-background shadow-sm" />
+                  <div className="absolute left-1/10 right-2/5 top-0 bottom-0 bg-primary rounded-full" />
+                  <div className="absolute left-1/10 top-1/2 -translate-y-1/2 w-4 h-4 rounded-full border-2 border-primary bg-background shadow-sm" />
+                  <div className="absolute right-2/5 top-1/2 -translate-y-1/2 w-4 h-4 rounded-full border-2 border-primary bg-background shadow-sm" />
                 </div>
               </div>
             </div>
@@ -540,7 +540,7 @@ const HeroSection: React.FC = () => {
               {t("landingPage.hero.badge")}
             </button>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight tracking-tight mb-6">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight sm:leading-none tracking-tight mb-6">
               {t("landingPage.hero.titlePrefix")}{" "}
               <span className="text-primary">
                 {t("landingPage.hero.titleHighlight")}
@@ -548,7 +548,7 @@ const HeroSection: React.FC = () => {
               {t("landingPage.hero.titleSuffix")}
             </h1>
 
-            <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed mb-8 max-w-lg">
+            <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed sm:leading-7 mb-8 max-w-lg">
               {t("landingPage.hero.description")}
             </p>
 
@@ -821,7 +821,7 @@ const CtaSection: React.FC = () => {
   return (
     <section className="bg-primary text-primary-foreground py-20 sm:py-28">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
-        <h2 className="text-3xl sm:text-4xl font-bold mb-5 leading-tight">
+        <h2 className="text-3xl sm:text-4xl font-bold mb-5 leading-tight sm:leading-10">
           {t("landingPage.cta.title")}
         </h2>
         <p className="text-lg opacity-80 mb-10 leading-relaxed">

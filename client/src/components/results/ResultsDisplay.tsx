@@ -291,7 +291,7 @@ export const ResultsDisplay: React.FC<ResultsDisplayProps> = ({
         />
 
         {showFilters && (
-          <div className="border border-border rounded-lg p-4 space-y-5 bg-muted/20">
+          <div className="border border-border rounded-lg p-4 bg-muted/20">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               <RangeFilterSlider
                 icon={Target}
